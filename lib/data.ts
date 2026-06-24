@@ -148,3 +148,4 @@ export const data: DataShape = {
   statuses: ['clutch', 'fail', 'funny', 'reaction', 'win', 'epic'],
 };
 // idk
+// good enough
