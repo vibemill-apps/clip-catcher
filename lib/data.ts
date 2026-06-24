@@ -147,3 +147,4 @@ export const data: DataShape = {
   games: ['CS2', 'Valorant', 'Rocket League', 'Apex Legends', 'Overwatch 2', 'League of Legends', 'Variety'],
   statuses: ['clutch', 'fail', 'funny', 'reaction', 'win', 'epic'],
 };
+// idk
